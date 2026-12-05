@@ -16,7 +16,8 @@ permissions: {}
 #   2. Required status checks on the target branch — GitHub's auto-merge fires
 #      as soon as the branch's requirements are met, so with none required that
 #      would be immediately, CI unread. The target branch, dev, requires:
-#      `build`, `Analyze (javascript-typescript)`, `Dependency review`
+#      `build`, `Analyze (javascript-typescript)`, `Dependency review`,
+#      `Workflow audit`
 #
 # If either is ever removed, turn this workflow off with it.
 
