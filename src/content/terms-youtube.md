@@ -1,7 +1,7 @@
 ---
 title: White Ravens Publisher terms of use
 description: The terms for White Ravens Publisher, the tool White Ravens uses to upload videos to its YouTube channel through YouTube API Services.
-updated: '2026-09-21'
+updated: '2026-12-21'
 parent:
   href: /terms/
   title: Terms of use
@@ -31,4 +31,4 @@ Sections 5 to 7 of our general [terms of use](/terms/) (no warranty, limitation 
 
 ## 6. Changes and contact
 
-When these terms change, we update this page and the date at the top. Questions go to [kontakt@whiteravens.net](mailto:kontakt@whiteravens.net).
+When these terms change, we update this page and the date at the top. Questions go to [contact@whiteravens.net](mailto:contact@whiteravens.net).

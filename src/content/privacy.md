@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 description: How the White Ravens websites handle your data — what is collected, by whom, why and for how long, and what your rights are.
-updated: '2026-10-27'
+updated: '2026-12-21'
 ---
 
 White Ravens is a small non-profit collective. We treat privacy as a feature, not a feature flag, so our websites collect as little as they can. This policy explains exactly what happens to your data when you visit them, write to us or support us on Ko-fi.
@@ -25,7 +25,7 @@ Some of our tools and services handle other data and have their own policies:
 
 ## 2. Who is responsible
 
-White Ravens is not a registered company. Its websites are run by the White Ravens maintainer, [pavlojs](https://github.com/pavlojs), who is the controller of the personal data described here. For any question about privacy, or to exercise your rights, write to [kontakt@whiteravens.net](mailto:kontakt@whiteravens.net).
+White Ravens is not a registered company. Its websites are run by the White Ravens maintainer, [pavlojs](https://github.com/pavlojs), who is the controller of the personal data described here. For any question about privacy, or to exercise your rights, write to [contact@whiteravens.net](mailto:contact@whiteravens.net).
 
 ## 3. What we process, and why
 
@@ -63,7 +63,7 @@ When you choose a light or dark theme, a colour scheme, a code tab or a language
 
 ### 3.5 Email
 
-Email to kontakt@whiteravens.net passes through Cloudflare Email Routing, which forwards it to the maintainer's mailbox. We use your address and message only to deal with what you wrote about, and delete them once the matter is closed.
+Email to contact@whiteravens.net passes through Cloudflare Email Routing, which forwards it to the maintainer's mailbox. We use your address and message only to deal with what you wrote about, and delete them once the matter is closed.
 
 *Legal basis:* our legitimate interest in answering you (Art. 6(1)(f) GDPR), or steps you asked us to take (Art. 6(1)(b) GDPR).
 
@@ -126,7 +126,7 @@ Cloudflare's security cookies are strictly necessary to protect the websites, an
 
 ## 7. Your rights
 
-Under the GDPR you can ask us for access to the personal data we hold about you, and have it corrected, erased, restricted or handed to you in a portable format. You can also object to processing based on our legitimate interest. Write to [kontakt@whiteravens.net](mailto:kontakt@whiteravens.net); we answer within the time limits the GDPR sets, and may ask for details that help us find your data.
+Under the GDPR you can ask us for access to the personal data we hold about you, and have it corrected, erased, restricted or handed to you in a portable format. You can also object to processing based on our legitimate interest. Write to [contact@whiteravens.net](mailto:contact@whiteravens.net); we answer within the time limits the GDPR sets, and may ask for details that help us find your data.
 
 You can also complain to a data protection authority in the EU member state where you live or work, or where you believe the infringement took place. The European Data Protection Board lists [every national authority](https://www.edpb.europa.eu/about-edpb/our-members_en).
 
