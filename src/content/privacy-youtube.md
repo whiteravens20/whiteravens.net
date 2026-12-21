@@ -1,7 +1,7 @@
 ---
 title: White Ravens Publisher privacy policy
 description: How White Ravens Publisher, the tool White Ravens uses to upload videos to its YouTube channel, uses YouTube API Services and handles data.
-updated: '2026-09-21'
+updated: '2026-12-21'
 parent:
   href: /privacy/
   title: Privacy policy
@@ -17,7 +17,7 @@ White Ravens Publisher uses **YouTube API Services**. Google's handling of the d
 
 Only White Ravens uses White Ravens Publisher, and only for its own channel. The tool has no public interface: nobody else can sign in to it, and it never accesses any other YouTube account or anyone else's personal data. Visiting our websites or watching our videos gives it no data about you.
 
-The tool is run by the White Ravens maintainer, [pavlojs](https://github.com/pavlojs), who is responsible for the data described here. Contact: [kontakt@whiteravens.net](mailto:kontakt@whiteravens.net).
+The tool is run by the White Ravens maintainer, [pavlojs](https://github.com/pavlojs), who is responsible for the data described here. Contact: [admin@whiteravens.net](mailto:admin@whiteravens.net).
 
 ## 3. What the tool accesses
 
