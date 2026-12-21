@@ -17,7 +17,7 @@ White Ravens Publisher uses **YouTube API Services**. Google's handling of the d
 
 Only White Ravens uses White Ravens Publisher, and only for its own channel. The tool has no public interface: nobody else can sign in to it, and it never accesses any other YouTube account or anyone else's personal data. Visiting our websites or watching our videos gives it no data about you.
 
-The tool is run by the White Ravens maintainer, [pavlojs](https://github.com/pavlojs), who is responsible for the data described here. Contact: [contact@whiteravens.net](mailto:contact@whiteravens.net).
+The tool is run by the White Ravens maintainer, [pavlojs](https://github.com/pavlojs), who is responsible for the data described here. Contact: [admin@whiteravens.net](mailto:admin@whiteravens.net).
 
 ## 3. What the tool accesses
 

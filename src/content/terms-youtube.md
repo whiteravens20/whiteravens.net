@@ -31,4 +31,4 @@ Sections 5 to 7 of our general [terms of use](/terms/) (no warranty, limitation 
 
 ## 6. Changes and contact
 
-When these terms change, we update this page and the date at the top. Questions go to [contact@whiteravens.net](mailto:contact@whiteravens.net).
+When these terms change, we update this page and the date at the top. Questions go to [admin@whiteravens.net](mailto:admin@whiteravens.net).

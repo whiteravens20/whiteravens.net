@@ -13,7 +13,7 @@ Some of our tools and services have their own terms:
 
 ## 1. Who we are
 
-White Ravens is a small non-profit collective, not a registered company. Its websites are run by the White Ravens maintainer, [pavlojs](https://github.com/pavlojs). You can reach us at [contact@whiteravens.net](mailto:contact@whiteravens.net).
+White Ravens is a small non-profit collective, not a registered company. Its websites are run by the White Ravens maintainer, [pavlojs](https://github.com/pavlojs). You can reach us at [admin@whiteravens.net](mailto:admin@whiteravens.net).
 
 ## 2. Using our websites
 
