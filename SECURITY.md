@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Email **kontakt@whiteravens.net** or use
+Email **contact@whiteravens.net** or use
 [GitHub private vulnerability reporting](https://github.com/whiteravens20/whiteravens.net/security/advisories/new).
 You should receive a response within a few days. Please do not open public
 issues for security reports.

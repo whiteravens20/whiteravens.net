@@ -1,7 +1,7 @@
 ---
 title: Terms of use
 description: The terms for using the White Ravens websites — what you may do with them, what we promise and what we do not.
-updated: '2026-10-18'
+updated: '2026-12-21'
 ---
 
 These terms apply to our websites: [whiteravens.net](https://whiteravens.net), [blog.whiteravens.net](https://blog.whiteravens.net), [wrservices.link](https://wrservices.link), [home.wrservices.link](https://home.wrservices.link) and [status.wrservices.link](https://status.wrservices.link). By using them, you agree to these terms.
@@ -13,7 +13,7 @@ Some of our tools and services have their own terms:
 
 ## 1. Who we are
 
-White Ravens is a small non-profit collective, not a registered company. Its websites are run by the White Ravens maintainer, [pavlojs](https://github.com/pavlojs). You can reach us at [kontakt@whiteravens.net](mailto:kontakt@whiteravens.net).
+White Ravens is a small non-profit collective, not a registered company. Its websites are run by the White Ravens maintainer, [pavlojs](https://github.com/pavlojs). You can reach us at [admin@whiteravens.net](mailto:admin@whiteravens.net).
 
 ## 2. Using our websites
 

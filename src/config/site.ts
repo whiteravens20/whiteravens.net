@@ -4,7 +4,7 @@
 export const site = {
   name: 'White Ravens',
   url: 'https://whiteravens.net',
-  email: 'kontakt@whiteravens.net',
+  email: 'contact@whiteravens.net',
 
   docs: 'https://wrservices.link',
   home: 'https://home.wrservices.link',
